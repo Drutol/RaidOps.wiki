@@ -8,19 +8,19 @@ ___
 ####  It shows roster of all collected players with 5 slots for data type of your choosing.The list of buttons you can find here:
 ___
 
-![](http://i.imgur.com/sVW9nJq.png) - Settings Window.
+![](http://i.imgur.com/sVW9nJq.png) - ### Settings Window.
 ___
 
-![](http://i.imgur.com/mBSYaSD.png) - Checkbox button for enabling Mass Edit mode.
+![](http://i.imgur.com/mBSYaSD.png) - ### Checkbox button for enabling Mass Edit mode.
 ___
 
-![](http://i.imgur.com/pRp3rKe.png) - Button for Label customization.
+![](http://i.imgur.com/pRp3rKe.png) - ### Button for Label customization.
 ___
 
-![](http://i.imgur.com/jLTowcZ.png) - Button opening Decay window.
+![](http://i.imgur.com/jLTowcZ.png) - ### Button opening Decay window.
 ___
 
-![](http://i.imgur.com/v3L9tMY.png) - Button that leads to the Timed Awards window.
+![](http://i.imgur.com/v3L9tMY.png) - ### Button that leads to the Timed Awards window.
 ___
 
 
