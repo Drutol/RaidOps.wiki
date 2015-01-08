@@ -9,7 +9,7 @@ ___
 ___
 
 ![](http://i.imgur.com/sVW9nJq.png)
-##### Settings Window.
+##### [Settings](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager-Settings) Window.
 ___
 
 ![](http://i.imgur.com/mBSYaSD.png)
