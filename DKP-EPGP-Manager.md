@@ -28,6 +28,15 @@ ___
 ##### Button that leads to the Timed Awards window.
 ___
 
+![](http://i.imgur.com/aOV6Mp1.png)
+##### Controls for Mass Edit mode.
+___
 
+![](http://i.imgur.com/MkssnFD.png)
+##### Controls for adding new player entry manually.
+___
 
+![](http://i.imgur.com/jCy2KS5.png)
+##### Shortcuts to Hub and Trading widnow.
+___
 
