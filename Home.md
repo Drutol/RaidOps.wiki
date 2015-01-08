@@ -1,0 +1,8 @@
+## Welcome to the RaidOps wiki!  This addon grew big enoug to justify creating a small wiki section. Let's Start off with little description: RaidOps is an addon meant to track your raids and be a little helpful buddy during your raid endeavors.It consists of a few modules:
+## 1. DKP/EPGP Manager 
+## 2. Raid Tracking (aka "Raid Summaries")
+## 3. Bidding module
+## 4. Loot tracking
+## 5. Attendance tracking
+
+## Each module has its own page which has its own pages to explain everything. Enjoy!
