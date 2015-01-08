@@ -1,6 +1,6 @@
 # DKP/EPGP Manager Settings
 
-## This window allows you to configure most of the stuff concerning DKP/EPGP manager.
+## This window allows you to configure most of the stuff concerning [DKP/EPGP manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager).
 ![](http://i.imgur.com/X8xhGW9.png)
 
 ___
