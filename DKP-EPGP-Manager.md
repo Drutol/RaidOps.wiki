@@ -25,7 +25,7 @@ ___
 ___
 
 ![](http://i.imgur.com/v3L9tMY.png)
-##### Button that leads to the Timed Awards window.
+##### Button that leads to the [Timed Awards](https://github.com/Mordonus/RaidOps/wiki/Timed-Awards) window.
 ___
 
 ![](http://i.imgur.com/aOV6Mp1.png)
