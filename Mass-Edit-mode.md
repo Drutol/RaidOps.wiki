@@ -5,7 +5,11 @@
 ___
 
 ![](http://i.imgur.com/aOV6Mp1.png)
-#### The first one will select all players who are in raid with you right now.
-#### The second one deselects everything.
-#### The third one selects everything.
-#### The fourth one removes all selected entries.
+___
+##### The first one will select all players who are in raid with you right now.
+___
+##### The second one deselects everything.
+___
+##### The third one selects everything.
+___
+##### The fourth one removes all selected entries.
