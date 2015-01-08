@@ -1,6 +1,7 @@
 # DKP/EPGP Manager Settings
 
 ## This window allows you to configure most of the stuff concerning DKP/EPGP manager.
+![](http://i.imgur.com/X8xhGW9.png)
 
 ___
 
