@@ -1,0 +1,20 @@
+# DKP/EPGP Manager
+___
+### This is the first module written which initially was created to help my guild in DKP management back in September 2014.
+### This section is accesed via slash command /dkp.
+### Upon typing this in chat a window will appear:
+![](http://i.imgur.com/HfdbFYA.png)
+___
+####  It shows roster of all collected players with 5 slots for data type of your choosing.The list of buttons you can find here:
+___
+
+![](http://i.imgur.com/sVW9nJq.png) - Settings Window
+___
+
+![](http://i.imgur.com/mBSYaSD.png) - Checkbox button for enabling Mass Edit mode
+___
+
+
+
+
+
