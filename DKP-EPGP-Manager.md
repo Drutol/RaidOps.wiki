@@ -13,7 +13,7 @@ ___
 ___
 
 ![](http://i.imgur.com/mBSYaSD.png)
-##### Checkbox button for enabling Mass Edit mode.
+##### Checkbox button for enabling [Mass Edit mode](https://github.com/Mordonus/RaidOps/wiki/Mass-Edit-mode).
 ___
 
 ![](http://i.imgur.com/pRp3rKe.png)
