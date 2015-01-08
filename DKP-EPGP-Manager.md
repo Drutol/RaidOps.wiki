@@ -29,7 +29,7 @@ ___
 ___
 
 ![](http://i.imgur.com/aOV6Mp1.png)
-##### Controls for Mass Edit mode.
+##### Controls for [Mass Edit mode](https://github.com/Mordonus/RaidOps/wiki/Mass-Edit-mode)
 ___
 
 ![](http://i.imgur.com/MkssnFD.png)
