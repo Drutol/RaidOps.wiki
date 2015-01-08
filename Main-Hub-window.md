@@ -4,7 +4,7 @@
 ![](http://i.imgur.com/FEyDYnZ.png)
 ___
 #### This window is central hub of addon with shortcuts to different addon modules:
-#### DKP/EPGP Manager
+#### [DKP/EPGP Manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager)
 #### Attendance
 #### Loot List
 #### Network Bidding
