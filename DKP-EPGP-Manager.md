@@ -9,23 +9,23 @@ ___
 ___
 
 ![](http://i.imgur.com/sVW9nJq.png)
-### Settings Window.
+##### Settings Window.
 ___
 
 ![](http://i.imgur.com/mBSYaSD.png)
-### Checkbox button for enabling Mass Edit mode.
+##### Checkbox button for enabling Mass Edit mode.
 ___
 
 ![](http://i.imgur.com/pRp3rKe.png)
-### Button for Label customization.
+##### Button for Label customization.
 ___
 
 ![](http://i.imgur.com/jLTowcZ.png)
-### Button opening Decay window.
+##### Button opening Decay window.
 ___
 
 ![](http://i.imgur.com/v3L9tMY.png)
-### Button that leads to the Timed Awards window.
+##### Button that leads to the Timed Awards window.
 ___
 
 
