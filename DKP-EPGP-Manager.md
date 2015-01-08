@@ -38,6 +38,6 @@ ___
 ___
 
 ![](http://i.imgur.com/jCy2KS5.png)
-##### Shortcuts to Hub and Trading widnow.
+##### Shortcuts to [Hub](https://github.com/Mordonus/RaidOps/wiki/Main-Hub-window) and Trading widnow.
 ___
 
