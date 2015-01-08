@@ -1,6 +1,6 @@
 # Mass Edit mode
 
-#### This mode alows you to quickly select multiple entries in the main player list and modify all selected entries at once (including DKP/EP/GP modifications).It comes with 4 tools displayed next to activation button.
+#### This mode alows you to quickly select multiple entries in the main player list and modify all selected entries at once (including DKP/EP/GP modifications).It comes with 4 tools displayed next to [activation button](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager#checkbox-button-for-enabling-mass-edit-mode).
 
 ___
 
