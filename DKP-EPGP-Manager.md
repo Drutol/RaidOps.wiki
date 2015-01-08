@@ -17,7 +17,7 @@ ___
 ___
 
 ![](http://i.imgur.com/pRp3rKe.png)
-##### Button for Label customization.
+##### Button for [Label customization](https://github.com/Mordonus/RaidOps/wiki/Label-Customization).
 ___
 
 ![](http://i.imgur.com/jLTowcZ.png)
