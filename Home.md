@@ -1,4 +1,4 @@
-## Welcome to the RaidOps wiki!  This addon grew big enoug to justify creating a small wiki section. Let's Start off with little description: RaidOps is an addon meant to track your raids and be a little helpful buddy during your raid endeavors.It consists of a few modules:
+## Welcome to the RaidOps wiki!  This addon grew big enough to justify creating a small wiki section. Let's Start off with little description: RaidOps is an addon meant to track your raids and be a little helpful buddy during your raid endeavors.It consists of a few modules:
 
 ___
 
