@@ -10,3 +10,8 @@ ___
 ##### Final Countdown - Value in seconds which describes the time until the auction will end after stopping the auction.
 ##### Minim OverBid - Every Bid made has to be higher than the last highest bid + this value.
 ##### Spend one more - The winner will pay the value of the 2nd highest + 1.
+___
+#### Modes:
+##### DKP bidding comes in two variations : hidden which takes plance on whisper channel and open on party channel.
+##### Roll bidding also has two options : pure which just takes the roll value from (1-100) range and modified which adds on top of the roll X% of players DKP.
+##### EPGP bidding is the most simplistic one ; players just whisper !bid or !off and they are sorted by their PR value more advanced implementation can be found in Network Bidding.
