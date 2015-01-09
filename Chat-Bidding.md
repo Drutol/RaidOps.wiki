@@ -15,3 +15,11 @@ ___
 ##### DKP bidding comes in two variations : hidden which takes plance on whisper channel and open on party channel.
 ##### Roll bidding also has two options : pure which just takes the roll value from (1-100) range and modified which adds on top of the roll X% of players DKP.
 ##### EPGP bidding is the most simplistic one ; players just whisper !bid or !off and they are sorted by their PR value more advanced implementation can be found in Network Bidding.
+___
+#### Bidding:
+##### DKP Bidding:
+###### Player who wants the item simply writes to you the amount of DKP he is willing to spent if he wants this item for offspec(and offspec is enabled) he writes !off.
+##### Roll:
+###### Player just types /roll.
+##### EPGP Bidding:
+###### Player type !bid or !off for offspec.
