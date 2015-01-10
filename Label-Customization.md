@@ -17,10 +17,10 @@ ___
 ##### Net - Current value of player's DKP.
 ##### Tot - Value of DKP that has been earned since account creation.
 ##### Spent - Value of DKP player has spent.
-##### Hrs - How much time has this player spent Raiding.This is automaticallytracked during raid session or optionally you can track it in Timed Awards module.
+##### Hrs - How much time has this player spent Raiding.This is automatically tracked during raid session or optionally you can track it in [Timed Awards](https://github.com/Mordonus/RaidOps/wiki/Timed-Awards) module.
 ##### Priority -Value calculated by dividing the Tot value by the Spent Value.AKA Relational DKP.
 ##### EP - Value of player's Effort Points.
 ##### GP -  Value of player's Gear Points.
 ##### PR -  Value calculated by dividing the EP value by GP value
 ##### Raids -  Value of player's attended raids
-##### Item -  Last item received.Recoreded via bidding (chat and network)
+##### Item -  Last item received.Recoreded via [bidding](https://github.com/Mordonus/RaidOps/wiki/Bidding) (chat and network)
