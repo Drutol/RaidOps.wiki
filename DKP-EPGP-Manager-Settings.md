@@ -26,7 +26,7 @@ ___
 #### _Filter Account Creation_ - If you have Player Collection enabled , additional condition check will be applied for the player's affiliation title.If it's not the same as your guild's name then he won't be added to roster.
 ___
 
-#### _Enable PopUp_ - Simply Enables/Disables PopUp window.
+#### _Enable PopUp_ - Simply Enables/Disables [PopUp window](https://github.com/Mordonus/RaidOps/wiki/PopUp-window).
 ___
 
 #### _Inject Controls..._ - If you want to use the enhancements for default ML addon you have to have this checked and the bidding module is dependant on this option.
