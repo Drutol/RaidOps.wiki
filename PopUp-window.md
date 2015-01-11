@@ -1,0 +1,11 @@
+# PopUp window
+
+### Each time player is awarded an item by Master Looter the PopUp window will appear in order automate dkp subtraction procces.
+
+[Pic Here]
+
+___
+
+#### If an item was won during [chat bidding] the cost value will be automatically filled.
+#### If addon works in EPGP mode the cost will be set to the the item's GP value.
+#### This window can be disabled in [settings].
