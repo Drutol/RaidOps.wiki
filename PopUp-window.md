@@ -8,4 +8,4 @@ ___
 
 #### If an item was won during [chat bidding] the cost value will be automatically filled.
 #### If addon works in EPGP mode the cost will be set to the the item's GP value.
-#### This window can be disabled in [settings].
+#### This window can be disabled in [settings](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager-Settings).
