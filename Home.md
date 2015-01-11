@@ -6,7 +6,7 @@ ___
 ### 2. Raid Tracking (aka "Raid Summaries")
 ### 3. [Bidding module](https://github.com/Mordonus/RaidOps/wiki/Bidding)
 ### 4. Loot and Attendance tracking
-### 5. Improved ML addon
+### 5. [Improved ML addon](https://github.com/Mordonus/RaidOps/wiki/ML-Improvements)
 
 ___
 
