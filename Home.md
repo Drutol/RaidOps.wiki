@@ -5,8 +5,8 @@ ___
 ### 1. [DKP/EPGP Manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager) 
 ### 2. Raid Tracking (aka "Raid Summaries")
 ### 3. [Bidding module](https://github.com/Mordonus/RaidOps/wiki/Bidding)
-### 4. Loot tracking
-### 5. Attendance tracking
+### 4. Loot and Attendance tracking
+### 5. Improved ML addon
 
 ___
 
