@@ -1,6 +1,6 @@
 # Export/Import
 
-#Export and Import is accessed via "Export" button in [Settings]
+#Export and Import is accessed via "Export" button in [Settings](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager-Settings)
 
 ![](http://i.imgur.com/BtBLo9B.png)
 
