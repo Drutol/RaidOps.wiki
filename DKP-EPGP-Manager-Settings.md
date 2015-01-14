@@ -1,6 +1,7 @@
 # DKP/EPGP Manager Settings
 
 ## This window allows you to configure most of the stuff concerning [DKP/EPGP manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager).
+### [Export/Import](https://github.com/Mordonus/RaidOps/wiki/Export-Import) is accessed from this window.
 ![](http://i.imgur.com/drDXtr6.png)
 
 ___
