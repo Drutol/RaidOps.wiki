@@ -1,7 +1,7 @@
 # DKP/EPGP Manager Settings
 
 ## This window allows you to configure most of the stuff concerning [DKP/EPGP manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager).
-![](http://i.imgur.com/X8xhGW9.png)
+![](http://i.imgur.com/drDXtr6.png)
 
 ___
 
@@ -33,3 +33,7 @@ ___
 ___
 
 #### _Show GP Values on item Tooltips_ - Decide whether you want to have the GP values displayed on you tooltips.This requires EToolTip addon available on cure.com.
+
+___
+
+#### _Global Loot Tracking_ with this to checkboxes you can hide those items from addon so it won't spam windows with them.
