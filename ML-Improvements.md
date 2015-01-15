@@ -1,6 +1,6 @@
 # ML Improvements
 
-### This addon features some changes to the default ML addon, they can be disabled in [settings].
+### This addon features some changes to the default ML addon, they can be disabled in [settings](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager-Settings).
 ##### If you want to take advantage of this changes and don't want to download whole bulky addon there is [standalone version](http://www.curse.com/ws-addons/wildstar/226320-raidops-masterloot-improved-masterloot-addon) available.
 [Pic Here]
 ___
