@@ -23,4 +23,4 @@ ___
 #### Requirements
 ##### All what is needed is the default ML addon.
 ___
-##### All those changes should be compatible with other enhancing addons.
+##### All those changes should be compatible with other enhancing addons as long as they don't replace it.
