@@ -23,7 +23,7 @@ ___
 ___
 
 ![](http://i.imgur.com/jLTowcZ.png)
-##### Button opening Decay window.
+##### Button opening [Decay](https://github.com/Mordonus/RaidOps/wiki/DKP-Decay) window.
 ___
 
 ![](http://i.imgur.com/v3L9tMY.png)
