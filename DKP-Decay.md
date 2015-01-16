@@ -1,6 +1,6 @@
 #DKP Decay
 
-#### In this window you can schedule automatic DKP decay.
+#### In this window you can schedule automatic DKP decay.Activated via [this](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager#button-opening-decay-window) button in [main DKP/EPGP Manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager)window.
 
 ![](http://i.imgur.com/oGywEwt.png)
 
