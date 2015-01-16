@@ -1,6 +1,6 @@
 #Attendance Tracking
 
-#### Module depending on [Raid Summaries].Meant to quickly display player's attendance during raids.Accessed via [Hub] window.
+#### Module depending on [Raid Summaries].Meant to quickly display player's attendance during raids.Accessed via [Hub](https://github.com/Mordonus/RaidOps/wiki/Main-Hub-window) window.
 
 ![](http://i.imgur.com/GIvKoYG.png)
 
