@@ -19,6 +19,9 @@ ___
 ###### Instead of having to deal with those huge bars you can have tiles which are much less space consuming. List Arrangement is still available
 ##### Class Hide
 ###### If you find the class icon unneccesary feel free to hide it.
+
+##### Display Currently Equipped Item
+###### This will fetch data from recipents and display their currently equipped item.Raid member have to install [special addon](http://wildstar.curseforge.com/ws-addons/227076-raidops-member-module) for this feature.
 ___
 #### Requirements
 ##### All what is needed is the default ML addon.
