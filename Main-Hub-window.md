@@ -5,8 +5,8 @@
 ___
 #### This window is central hub of addon with shortcuts to different addon modules:
 #### [DKP/EPGP Manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager)
-#### Attendance
-#### Loot List
+#### [Attendance](https://github.com/Mordonus/RaidOps/wiki/Attendance-Tracking)
+#### [Loot List](https://github.com/Mordonus/RaidOps/wiki/Loot-Tracking)
 #### Network Bidding
 #### Raid Summaries
 ___
