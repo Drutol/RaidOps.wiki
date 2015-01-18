@@ -10,7 +10,7 @@ ___
 ##### Random Select
 ###### When an item is selected you can press the dice button and random player will be chosen. All you have to do is to press default assign button.
 ##### Shortcut to bidding
-###### Under the assign button you can find new one which is responsible for bidding. LMB will bring up [Chat Bidding](https://github.com/Mordonus/RaidOps/wiki/Chat-Bidding) and RMB [Network Bidding] window.
+###### Under the assign button you can find new one which is responsible for bidding. LMB will bring up [Chat Bidding](https://github.com/Mordonus/RaidOps/wiki/Chat-Bidding) and RMB [Network Bidding](https://github.com/Mordonus/RaidOps/wiki/Network-Bidding) window.
 ##### New Layout
 ###### Instead of having two columns of the same size next to each other you are provided with one smaller container in the upper part of the window for items and bigger one in the bottom meant for recipents.
 ##### Search
