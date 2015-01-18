@@ -7,7 +7,7 @@ ___
 #### [DKP/EPGP Manager](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager)
 #### [Attendance](https://github.com/Mordonus/RaidOps/wiki/Attendance-Tracking)
 #### [Loot List](https://github.com/Mordonus/RaidOps/wiki/Loot-Tracking)
-#### Network Bidding
+#### [Network Bidding](https://github.com/Mordonus/RaidOps/wiki/Network-Bidding)
 #### Raid Summaries
 ___
 
