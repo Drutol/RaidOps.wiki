@@ -2,6 +2,7 @@
 
 #### It's a separate addon available on [curse](http://www.curse.com/ws-addons/wildstar/227076-raidops-member-module).
 ##### It's required if you want to take advantage of [Network Bidding] or you want to have currently equipped items displayed in the [Master Loot](https://github.com/Mordonus/RaidOps/wiki/ML-Improvements) window.
+##### You can access this window via /ropsmm
 
 ![](http://media-curse.cursecdn.com/attachments/136/884/02acf8439ceb5d1ee0deb5e6bff6dc74.png)
 
