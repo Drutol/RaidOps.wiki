@@ -18,7 +18,7 @@ Right now the first part of this module is released ; that means One ML per raid
 ___
 
 ##### Step By Step Explaination
-## Make sure that both you and other players are on teh same [channel](https://github.com/Mordonus/RaidOps/wiki/Network-Bidding-Settings#channel-name-is-crucial-part-hereyou-can-type-here-whatever-you-want--just-make-sure-that-all-you-raid-members-in-raidops-member-module-have-the-same-thing-as-you)!
+## Make sure that both you and other players are on the same [channel](https://github.com/Mordonus/RaidOps/wiki/Network-Bidding-Settings#channel-name-is-crucial-part-hereyou-can-type-here-whatever-you-want--just-make-sure-that-all-you-raid-members-in-raidops-member-module-have-the-same-thing-as-you)!
 ###### 1.Item Drops
 Given the ML window you need to press with Right Mouse Button (an item needs to be selected) on the button "Chat Bidding/Network Bidding" under default assign button.
 ###### 2.Gui Appears
