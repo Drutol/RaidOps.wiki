@@ -14,4 +14,4 @@ ___
 ###### This is for [Network Bidding] , auctions can be placed by using an anchor, test auctions act like a real ones so you can set everything up to suit your need.
 
 ##### Display Item Cost
-###### Like main addon this one here enables you to display item cost on item tooltips.Requires EToiltip addon.
+###### Like main addon this one here enables you to display item cost on item tooltips.Requires ETooltip addon.
