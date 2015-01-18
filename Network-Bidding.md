@@ -4,6 +4,8 @@
 
 #### Raid members have to install this [addon](https://github.com/Mordonus/RaidOps/wiki/RaidOps-Member-Module)
 
+#### I strongly recommend testing this before a raid to get a hang of it.
+
 [Pic]
 
 ___
@@ -20,4 +22,4 @@ As soon as responses start flowing the big empty window will populate with tiles
 ###### 5.Selecting Tile
 If you click on tile The window on the right will populate and present player's PR currently equipped item and last item won.Now you can assign an item to the player.
 ###### 6.Assigning
-If you decided who will get this item just press assign button under detailed inf container.Now two things can happen: Either it will be sent to player or the ML looter window will popup with selected both item and player waiting to press "Assign"
+If you decided who will get this item just press assign button under detailed inf container.Now two things can happen: Either it will be sent to player or the ML looter window will popup with selected both item and player waiting to press "Assign" , depending on what you have opted for in [settings].
