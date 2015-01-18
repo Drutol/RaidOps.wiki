@@ -10,7 +10,10 @@
 
 ![](http://i.imgur.com/7wc5Vut.png)
 ___
+#### Possible choices:
+![](http://i.imgur.com/JMc825H.png)
 
+___
 Right now the first part of this module is released ; that means One ML per raid configuration , the configuration where you can add multiple MLs(who can vote for players) is coming soon.
 ___
 
@@ -23,6 +26,7 @@ For each auction another tab is prepared so multiple auctions can be running at 
 Now ,addon sends to every raid member request to make choice whether they _Need , Greed , Pass_ an item  or _they think that this is a slight upgrade_.Upon making their mind the return message is sent back to ML.
 ###### 4.Receiving responses
 As soon as responses start flowing the big empty window will populate with tiles containing player's choice class and name.
+![](http://i.imgur.com/qnK7YuZ.png)
 ###### 5.Selecting Tile
 If you click on tile The window on the right will populate and present player's PR currently equipped item and last item won.Now you can assign an item to the player.
 ###### 6.Assigning
