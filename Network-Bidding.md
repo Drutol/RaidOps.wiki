@@ -2,7 +2,7 @@
 
 #### Network Bidding is gui based loot distribution method where raid members are given an auction window with a few choices, their choices are sent back to the Master Looter groupped by player's choice and sorted by PR value and Votes.Master Looter will see what the player's current item is and the last item that player won.
 
-#### Raid members have to install this [addon](https://github.com/Mordonus/RaidOps/wiki/RaidOps-Member-Module)
+#### Raid members have to install this [addon](https://github.com/Mordonus/RaidOps/wiki/RaidOps-Member-Module).
 
 #### I strongly recommend testing this before a raid to get a hang of it.
 
@@ -31,3 +31,6 @@ As soon as responses start flowing the big empty window will populate with tiles
 If you click on tile The window on the right will populate and present player's PR currently equipped item and last item won.Now you can assign an item to the player.
 ###### 6.Assigning
 If you decided who will get this item just press assign button under detailed inf container.Now two things can happen: Either it will be sent to player or the ML window will popup with selected both item and player waiting to press "Assign" , depending on what you have opted for in [settings].
+
+___
+#### Can be configured via wrench button that leads to the [Network Bidding Settings](http://i.imgur.com/a4a0LVP.png)
