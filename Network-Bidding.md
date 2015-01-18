@@ -9,7 +9,9 @@
 #### Main gui can be accessed via main Hub or by clicking with RMB on the special button added to ML addon.
 
 [Pic]
+___
 
+Right now the first part of this module is released ; that means One ML per raid configuration , the configuration where you can add multiple MLs(who can vote for players) is coming soon.
 ___
 
 ##### Step By Step Explaination
