@@ -33,4 +33,4 @@ If you click on tile The window on the right will populate and present player's 
 If you decided who will get this item just press assign button under detailed inf container.Now two things can happen: Either it will be sent to player or the ML window will popup with selected both item and player waiting to press "Assign" , depending on what you have opted for in [settings].
 
 ___
-#### Can be configured via wrench button that leads to the [Network Bidding Settings](http://i.imgur.com/a4a0LVP.png)
+#### Can be configured via wrench button that leads to the [Network Bidding Settings](https://github.com/Mordonus/RaidOps/wiki/Network-Bidding-Settings)
