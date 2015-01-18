@@ -19,5 +19,5 @@ ___
 
 ___
 
-Example auctions:
-![](http://i.imgur.com/a4a0LVP.png)
+####Example auctions:
+#![](http://i.imgur.com/a4a0LVP.png)
