@@ -16,3 +16,8 @@ ___
 
 ##### Display Item Cost
 ###### Like main addon this one here enables you to display item cost on item tooltips.Requires ETooltip addon.
+
+___
+
+Example auctions:
+![](http://i.imgur.com/a4a0LVP.png)
