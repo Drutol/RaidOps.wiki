@@ -21,3 +21,6 @@ ___
 
 ####Example auctions:
 #![](http://i.imgur.com/a4a0LVP.png)
+
+####Example item tooltip with GP value.
+#![](http://i.imgur.com/Kk83QCV.png)
