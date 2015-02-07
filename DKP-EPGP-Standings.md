@@ -7,4 +7,4 @@
 
 ___
 
-##### This widnow can be accesed via /ropsmms or via [main window](https://github.com/Mordonus/RaidOps/wiki/RaidOps-Member-Module)
+##### This windnow can be accesed via /ropsmms or via [main window](https://github.com/Mordonus/RaidOps/wiki/RaidOps-Member-Module)
