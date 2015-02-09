@@ -5,7 +5,7 @@
 ##### You can access this window via /ropsmm
 ##### You can also check whole guild's/raid's [DKP/EPGP Standings](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Standings)!
 
-![](http://media-curse.cursecdn.com/attachments/136/884/02acf8439ceb5d1ee0deb5e6bff6dc74.png)
+![](http://i.imgur.com/7JZxlEs.png)
 
 ___
 
