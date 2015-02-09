@@ -25,3 +25,11 @@ ___
 
 ####Example item tooltip with GP value.
 #![](http://i.imgur.com/Kk83QCV.png)
+
+____
+
+#### Logs Fetching
+
+![](http://i.imgur.com/EU7Eyht.png)
+
+###### Just press the button in the upper left corner and reqeust for your logs will be sent over current channel to the person specified as main ML in [Standings](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Standings) window.
