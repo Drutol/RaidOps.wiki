@@ -14,7 +14,7 @@ ___
 ![](http://i.imgur.com/JMc825H.png)
 
 ___
-Right now the first part of this module is released ; that means One ML per raid configuration , the configuration where you can add multiple MLs(who can vote for players) is coming soon.
+### With rev 122 Multi-ML configuration and voting are now a thing , still may be a bit unstable.
 ___
 
 ##### Step By Step Explaination
@@ -32,6 +32,10 @@ As soon as responses start flowing the big empty window will populate with tiles
 If you click on tile The window on the right will populate and present player's PR currently equipped item and last item won.Now you can assign an item to the player.
 ###### 6.Assigning
 If you decided who will get this item just press assign button under detailed inf container.Now two things can happen: Either it will be sent to player or the ML window will popup with selected both item and player waiting to press "Assign" , depending on what you have opted for in [settings].
+
+___
+##### What if there is more than one person in charge of loot distribution?
+###### Assistants who install the main addon will be able not only to take part in bidding but also vote for player who in their opinion should get the item.
 
 ___
 #### Can be configured via wrench button that leads to the [Network Bidding Settings](https://github.com/Mordonus/RaidOps/wiki/Network-Bidding-Settings)
