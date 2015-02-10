@@ -8,7 +8,7 @@
 
 #### Main gui can be accessed via main Hub or by clicking with RMB on the special button added to ML addon.
 
-![](http://i.imgur.com/7wc5Vut.png)
+![](http://i.imgur.com/bUu7VkL.png)
 ___
 #### Possible choices:
 ![](http://i.imgur.com/JMc825H.png)
