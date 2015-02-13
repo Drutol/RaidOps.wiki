@@ -6,7 +6,7 @@
 
 #### I strongly recommend testing this before a raid to get a hang of it.
 
-#### Main gui can be accessed via main Hub or by clicking with RMB on the special button added to ML addon.
+#### Main gui can be accessed via main Hub or by clicking with Right Mouse Button on the special button added to ML addon.
 
 ![](http://i.imgur.com/bUu7VkL.png)
 ___
