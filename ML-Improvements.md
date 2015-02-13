@@ -2,7 +2,7 @@
 
 ### This addon features some changes to the default ML addon, they can be disabled in [settings](https://github.com/Mordonus/RaidOps/wiki/DKP-EPGP-Manager-Settings).
 ##### If you want to take advantage of this changes and don't want to download whole bulky addon there is [standalone version](http://www.curse.com/ws-addons/wildstar/226320-raidops-masterloot-improved-masterloot-addon) available.
-![](http://i.imgur.com/e2BtIfQ.png)
+![](http://i.imgur.com/jb2iC1g.png)
 
 ###### You can access this window via /ropsml
 ___
@@ -21,6 +21,10 @@ ___
 ###### Instead of having to deal with those huge bars you can have tiles which are much less space consuming. List Arrangement is still available
 ##### Class Hide
 ###### If you find the class icon unneccesary feel free to hide it.
+##### Multi Assign
+###### You can now select multiple items and all those items will go the selected player.
+##### Guild Bank entry
+###### You can add Guild Bank entry tied to somebody in charge of loot.Upon assignment the information about the assigned loot will display Guild Bank instead of this player.
 
 ##### Display Currently Equipped Item
 ###### This will fetch data from recipents and display their currently equipped item.Raid member have to install [special addon](http://wildstar.curseforge.com/ws-addons/227076-raidops-member-module) for this feature.
