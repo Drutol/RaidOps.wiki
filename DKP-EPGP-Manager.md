@@ -5,7 +5,7 @@ ___
 ####This is the place where you [modify EP/GP/DKP](https://github.com/Mordonus/RaidOps/wiki/Modifying-DKP-EP-GP)
 #### Pressing RMB on entry will bring [Detail View](https://github.com/Mordonus/RaidOps/wiki/Detail-View).
 ##### This is the first module written which initially was created to help my guild in DKP management back in September 2014.
-![](http://i.imgur.com/HfdbFYA.png)
+![](http://i.imgur.com/vdz2dnA.png)
 ___
 ####  It shows roster of all collected players with 5 slots for [data type](https://github.com/Mordonus/RaidOps/wiki/Label-Customization#data-types) of your choosing.The list of buttons you can find here:
 ___
