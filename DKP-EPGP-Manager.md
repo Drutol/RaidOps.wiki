@@ -3,7 +3,7 @@ ___
 
 ### This section is accesed via slash command /dkp.
 ####This is the place where you [modify EP/GP/DKP](https://github.com/Mordonus/RaidOps/wiki/Modifying-DKP-EP-GP)
-#### Pressing RMB on entry will bring [Detail View](https://github.com/Mordonus/RaidOps/wiki/Detail-View).
+#### Pressing RMB on entry will bring [Context menu](https://github.com/Mordonus/RaidOps/wiki/Context-menu).
 ##### This is the first module written which initially was created to help my guild in DKP management back in September 2014.
 ![](http://i.imgur.com/vdz2dnA.png)
 ___
