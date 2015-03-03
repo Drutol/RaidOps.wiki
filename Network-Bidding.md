@@ -1,6 +1,6 @@
 #Network Bidding
 
-#### Network Bidding is gui based loot distribution method where raid members are given an auction window with a few choices, their choices are sent back to the Master Looter groupped by player's choice and sorted by PR value and Votes.Master Looter will see what the player's current item is and the last item that player won.
+#### Network Bidding is a GUI based loot distribution method where raid members are given an auction window with a few choices. Their choices are sent back to the Master Looter grouped by player's choice and sorted by PR value and Votes. Master Looter will see what the player's current item is and the last item that player won.
 
 #### Raid members have to install this [addon](https://github.com/Mordonus/RaidOps/wiki/RaidOps-Member-Module).
 
@@ -20,11 +20,11 @@ ___
 ##### Step By Step Explaination
 ## Make sure that both you and other players are on the same [channel](https://github.com/Mordonus/RaidOps/wiki/Network-Bidding-Settings#channel-name-is-crucial-part-hereyou-can-type-here-whatever-you-want--just-make-sure-that-all-you-raid-members-in-raidops-member-module-have-the-same-thing-as-you)!
 ###### 1.Item Drops
-Given the ML window you need to press with Right Mouse Button (an item needs to be selected) on the button "Chat Bidding/Network Bidding" under default assign button.
-###### 2.Gui Appears
-For each auction another tab is prepared so multiple auctions can be running at the same time.All you need to do is to press button "Start"
+To begin Network Bidding, select the desired item then click the "Network Bidding" button beneath "Assign Loot".
+###### 2.GUI Appears
+For each auction another tab is prepared so multiple auctions can be running at the same time. To start each bid, simply press "Start". 
 ###### 3.Auction starts
-Now ,addon sends to every raid member request to make choice whether they _Need , Greed , Pass_ an item  or _they think that this is a slight upgrade_.Upon making their mind the return message is sent back to ML.
+Now, addon sends to every raid member request to make choice whether they _Need , Greed , Pass_ an item  or _they think that this is a slight upgrade_.Upon making their mind the return message is sent back to ML.
 ###### 4.Receiving responses
 As soon as responses start flowing the big empty window will populate with tiles containing player's choice class and name.Please note that player has to be in database.
 #![](http://i.imgur.com/qnK7YuZ.png)
