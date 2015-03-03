@@ -26,12 +26,12 @@ For each auction another tab is prepared so multiple auctions can be running at 
 ###### 3.Auction starts
 Now, addon sends to every raid member request to make choice whether they _Need , Greed , Pass_ an item  or _they think that this is a slight upgrade_.Upon making their mind the return message is sent back to ML.
 ###### 4.Receiving responses
-As soon as responses start flowing the big empty window will populate with tiles containing player's choice class and name.Please note that player has to be in database.
+As soon as responses start flowing in, the window will populate with tiles containing players' choices, classes and name. Please note that the players have to be in the database.
 #![](http://i.imgur.com/qnK7YuZ.png)
 ###### 5.Selecting Tile
-If you click on tile The window on the right will populate and present player's PR currently equipped item and last item won.Now you can assign an item to the player.
+If you click on a tile the space to the right will populate with the player's PR, currently equipped item, and last item won. Now you can assign an item to the player.
 ###### 6.Assigning
-If you decided who will get this item just press assign button under detailed inf container.Now two things can happen: Either it will be sent to player or the ML window will popup with selected both item and player waiting to press "Assign" , depending on what you have opted for in [settings].
+Once decided who will get this item, press the "assign" button under detailed info container. Now two things can happen: Either it will be sent to player or the ML window will popup with selected both item and player waiting to press "Assign" , depending on what you have opted for in [settings].
 
 ___
 ##### What if there is more than one person in charge of loot distribution?
