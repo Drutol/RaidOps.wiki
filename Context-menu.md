@@ -1,6 +1,6 @@
 #Context menu
 
-#### Upon pressing RMB on an entry in main window this window will appear:
+#### Pressing RMB (right mouse button) on a player in the EPGP/DKP window will bring up the context menu. It looks like this:
 
 ![](http://i.imgur.com/NqNrHEI.png)
 ___
