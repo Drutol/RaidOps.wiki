@@ -1,3 +1,5 @@
+#Currently outdated - will be rewritten soon.
+
 ## Welcome to the RaidOps wiki!  Here, each piece of the addon will be broken up and have its functionality explained. 
 ___
 ###Let's Start off with little description: RaidOps is an addon meant to track information about your raids and provide assistance with loot distribution.It consists of a few modules:
