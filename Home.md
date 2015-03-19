@@ -1,4 +1,4 @@
-#Currently outdated - will be rewritten soon.
+#Currently outdated - will be rewritten soon (the UI is changing somewhat with every update , when it'll stabilize the "soon" will come).
 
 ## Welcome to the RaidOps wiki!  Here, each piece of the addon will be broken up and have its functionality explained. 
 ___
