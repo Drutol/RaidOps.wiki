@@ -25,7 +25,7 @@ Event handlers are created in fill in the statement manner.
 You can inspect existing handlers by pressing "Show handled events"
 in CE window.
 
-Each entry will tell you:
+Each entry contains following information:
 * Name of Boss/Unit.
 * Who is the recipent.
 * What is awarded upon triggering.
