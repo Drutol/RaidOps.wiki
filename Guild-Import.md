@@ -1,6 +1,6 @@
 ## Description:
 
-Guild Import simply imports player from your guild. Accessed from Settings window.
+Guild Import simply imports players from your guild. Accessed from Settings window.
 
 Before you add players to database you can filter out players based on their:
 * Rank.
