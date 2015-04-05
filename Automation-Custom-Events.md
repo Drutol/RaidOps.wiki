@@ -6,6 +6,10 @@ Event handlers are created in fill in the statement manner.
 
 > When: Boss/Unit named: strBoss/strUnit dies. Award: RaidMembers/RaidMembers + Queue with: n EP , n GP , n DKP.
 
+#### Available options:
+* Enable/Disable tracking.
+* Track only while in raid.
+
 #### Adding handler step by step:
 * Open CE(Custom Events window)
 * Open first dropdown list and select:
