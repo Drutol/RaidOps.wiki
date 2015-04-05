@@ -19,4 +19,10 @@ This means that people will request your data , each request is logged for you t
 
 #### Data fetching.
 
-You are the one who wants to get somebody's data. You need to fill in **Exact* player name you want to fetch from and press **Enter**.After
+You are the one who wants to get somebody's data. You need to fill in **Exact** player name you want to fetch from and press **Enter**.Now you can press fetch button and wait for chat message.
+
+You can fetch data every X Minutes , and you can filter out request sending with those options:
+* Request only while in raid.
+* Request only while out of combat.
+
+Upon enabling the timer will start countdown to next request.
