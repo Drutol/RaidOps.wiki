@@ -4,7 +4,9 @@ Undo can be your life saver , when you've done something wrong. Simply press the
 * Blue left pointing arrow for direct undo.
 * "+" Button for detailed history and redo.
 
-## Recent Activity
+In order to perform undo press the blue arrow in main window or red arrow pointing left in Recent Activity window.
+
+#### Recent Activity
 
 Window entitled "Recent Activity" presents your last 15 actions and shows following information:
 * Index.
@@ -16,6 +18,8 @@ Window entitled "Recent Activity" presents your last 15 actions and shows follow
 * Timestamp.
 
 #### Redo
+
+Every Undo can be redone.Just press small red arrow pointing right in Recent Activity window.Performing redo will add undo entry back.
 
 #### Registered events:
 	* "{Added Player}",
