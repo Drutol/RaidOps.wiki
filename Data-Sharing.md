@@ -14,3 +14,17 @@ Data requests can be filtered out with following settings:
 * Send info only about raid members.
 
 Each request can be logged if you so desire.
+
+#### Data fetching:
+
+Data is fetched using RaidOps Member Module addon:
+* /ropsmms - for standings window
+* /ropsmm - for main window
+
+In order to fetch you have to input provided guild channel name in main window as well as **Exact** name of the peron you want to fetch from. From now on you just need to press "Fetch!" button.
+
+You can sort , group and filter entries nearly in the same way as in main addon.
+
+Fetching logs requires you to input the name and channel in standings window as well. Logs can be fetched by pressing the button in the upper left corner of logs window brought up by button i main window.
+
+## Screenshots
