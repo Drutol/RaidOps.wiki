@@ -8,13 +8,15 @@ It has been a long time , but we've finally reached version 2.0 . If you tried t
 
 It does basically 3 things:
 
-- [x] EPGP Management
-- [x] Extended Loot Distribution System
+- [x] EPGP Management*.
+- [x] Extended Loot Distribution System aka "Network Bidding".
 - [x] Enhancements to carbine's Master Loot Addon.
+
+* DKP is still there but it's no longer emphasized.
 
 EPGP management is the core functionality with the most deep to it while the other two are smaller modules focused strictly on one thing.
 
 ## Quick Tour:
 
-
+The addon is quite big so I've decided to write a few small guides to help you out , but generally I'd advise to go through the UI and check how the things work.
 
