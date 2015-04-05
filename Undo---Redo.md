@@ -22,7 +22,7 @@ Window entitled "Recent Activity" presents your last 15 actions and shows follow
 	* "{Added Many Players}",
 	* "{Removed Player}",
 	* "{Removed Multiple Players}",
-	* "{Award for %s , ID : %s}",
+	* "{Award for %s , ID : %s}", (Custom Events)
 	* "{Timed Award}",
 	* "{Added DKP}",
 	* "{Added EP}",
