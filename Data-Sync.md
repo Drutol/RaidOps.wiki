@@ -26,3 +26,5 @@ You can fetch data every X Minutes , and you can filter out request sending with
 * Request only while out of combat.
 
 Upon enabling the timer will start countdown to next request.
+
+## Screenshots
