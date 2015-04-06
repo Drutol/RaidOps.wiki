@@ -54,5 +54,6 @@ List of all options grouped as in the window:
 * Credits
 * Changelog
 
+##Screenshots:
 
 
