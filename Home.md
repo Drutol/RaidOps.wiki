@@ -12,7 +12,7 @@ It does basically 3 things:
 - [x] Extended Loot Distribution System aka "Network Bidding".
 - [x] Enhancements to carbine's Master Loot Addon.
 
-* DKP is still there but it's no longer emphasized.
+DKP is still there but it's no longer emphasized.
 
 EPGP management is the core functionality with the most deep to it while the other two are smaller modules focused strictly on one thing.
 
