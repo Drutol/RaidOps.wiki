@@ -2,6 +2,8 @@
 
 This window provides access to many options and serves as a gateway to other smaller utility modules. Accessed from main window.
 
+#### Options:
+
 List of all options grouped as in the window:
 * Automatic profile creation
     * Player Collection
@@ -39,5 +41,18 @@ List of all options grouped as in the window:
     * Track timed awards undo.
     * Enable Networking.
         * You are invisible for other clients as far as Network Bidding is concerned.
+* Undo Enable/Disable
+
+#### Modules accessed that can be accessed from here:
+
+* EPGP Settings
+* Data sharing
+* Data sync
+* Guild import
+* Standby list
+* Export/Import
+* Credits
+* Changelog
+
 
 
