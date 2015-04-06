@@ -14,6 +14,8 @@ Loot Logs are working on the item bubbles idea , each bubble has it's own catego
 * Item Category
 * Date
 
+#### Filtering
+
 You can filter out which items you want to present with following settings:
 
 * Show only equippable.
