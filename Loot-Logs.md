@@ -10,9 +10,11 @@ Loot Logs present in neat manner all items won by an individual , by whole roste
 
 Loot Logs are working on the item bubbles idea , each bubble has it's own category depending on grouping:
 
-* Recipient's' name
+* Recipient's name.
 * Item Category
 * Date
+
+Each bubble has own grid of items displaying drop count and winner(s).
 
 #### Filtering
 
@@ -38,5 +40,9 @@ There's a purple weapon in one of the bubbles and you set the filter to display 
 
 Simply put: 
 OR requires only this requirement to be met while AND requires itself as well as the rest of ANDs to be met.
+
+#### Searching:
+
+You can search for certain item , if the item is found appropriate bubble will expand , grey out other items and add yellow pointer to found item.
 
 ## Screenshots:
