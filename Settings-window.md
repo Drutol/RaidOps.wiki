@@ -9,18 +9,35 @@ List of all options grouped as in the window:
     * Filter account creation
         * Only players with your guild's name in nameplate affiliation will be added.
 * Pop-up window
-    * Enable/Disable
+    * Enable/Disable.
     * Set quick GP decrease percentage.
     * Skip Guild Bank pop-up.
         * This will occur when you enable GB display in ML Settings window.
     * Skip pop-up window when recipient was chosen at random.
         * Using random button added to Master Loot window.
 * Display settings
-    * Use colored class icons
-    * Enumerate entries
-    * Display role icons
+    * Use colored class icons.
+    * Enumerate entries.
+    * Display role icons.
     * Count selected players in Mass Edit mode.
     * Set decimal precision of PR value.
     * Set decimal precision of EP and GP value.
 * Logging
+    * Enable/Disable Personal Logs.
+    * Enable/Disable Loot Logs.
+    * Save undo logs between reloads.
+* Loot Filtering
+    * Explained here.
+* Miscellaneous
+    * Enable Whispering.
+    * Show GP values on item tooltips.
+        * Requires EToolTip addon.
+    * Inject controls to Master Loot addon.
+        * And therefore enable Chat Bidding and Network Bidding.
+    * Remove entry from invites list on error.
+        * Error is everything except Accept and Decline.
+    * Track timed awards undo.
+    * Enable Networking.
+        * You are invisible for other clients as far as Network Bidding is concerned.
+
 
