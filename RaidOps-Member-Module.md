@@ -1,11 +1,17 @@
 ## Description
 
 Client addon for raid members.
-## Slash commands:
+
+#### Slash commands:
 * /ropsmms - for standings window
 * /ropsmm - for main window
 
-## It is required for following features:
+#### Capabilities:
+* Network Bidding client
+* Data sharing client
+* Display of GP value on item tooltip.
+
+#### It is required for following features:
 
 * Network Bidding
  * Each time new auction is started by Master Looter , new window will appear prompting you to make decision on whether you want this item or not (or else).
@@ -27,4 +33,13 @@ Fetching logs requires you to input the name and channel in standings window as 
 
 * Network Bidding auctions.
  * Enable / Disable
- * 
+ * Automatic auction window resize
+ * Keep new auctions on top
+ * Close auction on Pass
+ * Close auction when item is assigned
+ * Filter auctions to show only items that you can equip
+* Show GP value on item tooltips.
+* Set item cost formula.
+* Set Guild Channel name.
+
+## Screenshots
