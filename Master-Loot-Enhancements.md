@@ -1,0 +1,32 @@
+## Description:
+
+This module is an important part for all bidding functionalities provided , it heavily **alters** default carbine's Master Loot addon and therefore it's required to have the stock one enabled. If it's not found Chat and Network Bidding will be disabled.
+
+Can be disabled in Settings window.
+
+## Features:
+
+* Arrange players in:
+ * Tiles
+ * List
+* Arrange loot in:
+ * Tiles
+ * List
+* Loot and recipients list layouts:
+ * Vertical
+ * Horizontal
+* Ability to assign multiple items to one person at once.
+* Display currently equipped item by the recipient.
+ * Requires Member Module addon.
+* Display last item won by each recipient.
+* Add Guild Bank entry on top of the list.
+ * This entry serves as a shortcut to the person in charge of Guild Bank , upon assign chat message will point Guild Bank as a recipient.
+* Select looter at random.
+* Sort looters by name or PR value.
+
+## Screenshots:
+
+
+
+
+
