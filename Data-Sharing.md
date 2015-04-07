@@ -25,6 +25,6 @@ In order to fetch you have to input provided guild channel name in main window a
 
 You can sort , group and filter entries nearly in the same way as in main addon.
 
-Fetching logs requires you to input the name and channel in standings window as well. Logs can be fetched by pressing the button in the upper left corner of logs window brought up by button i main window.
+Fetching logs requires you to input the name and channel in standings window as well. Logs can be fetched by pressing the button in the upper left corner of logs window brought up by button in main window.
 
 ## Screenshots
