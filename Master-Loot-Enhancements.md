@@ -5,7 +5,7 @@ This module is an important part for all bidding functionalities provided , it h
 Can be disabled in Settings window.
 Separate module without unnecessary features (EPGP related) can be found on curse.
 
-## Features:
+#### Features:
 
 * Arrange players in:
  * Tiles
