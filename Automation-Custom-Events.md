@@ -37,5 +37,8 @@ Each entry contains following information:
 * How many times did this handler trigger.
 
 ## Screenshots
+[Imgur album](http://imgur.com/a/9QrYu#0)
+![Imgur](http://i.imgur.com/Zinn7mc.png)
+![Imgur](http://i.imgur.com/yqUWDFF.png)
         
 
