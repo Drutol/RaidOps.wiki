@@ -8,3 +8,4 @@ If you want to remove somebody just select an entry and press remove button.
 Players can be both added and removed from context menu.
 
 ## Screenshots:
+![Imgur](http://i.imgur.com/ar5Rz6u.png)
