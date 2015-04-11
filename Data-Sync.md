@@ -31,3 +31,4 @@ You can fetch data every X Minutes , and you can filter out request sending with
 Upon enabling the timer will start countdown to next request.
 
 ## Screenshots
+![Imgur](http://i.imgur.com/0o37RVn.png)
