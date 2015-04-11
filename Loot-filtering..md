@@ -26,5 +26,6 @@ The list of words separated by semicolon ( ; ). They are evaluated by Whitelist 
 
 
 ## Screenshots
- 
-
+![Imgur](http://i.imgur.com/HTcQnJ7.png)
+![Imgur](http://i.imgur.com/9JxC0gu.png)
+![Imgur](http://i.imgur.com/BOhMzQQ.png)
