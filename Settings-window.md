@@ -55,5 +55,5 @@ List of all options grouped as in the window:
 * Changelog
 
 ##Screenshots:
-
+![Imgur](http://i.imgur.com/jYY88LV.png)
 
