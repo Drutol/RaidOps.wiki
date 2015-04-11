@@ -28,3 +28,4 @@ You can sort , group and filter entries nearly in the same way as in main addon.
 Fetching logs requires you to input the name and channel in standings window as well. Logs can be fetched by pressing the button in the upper left corner of logs window brought up by button in main window.
 
 ## Screenshots
+![Imgur](http://i.imgur.com/UrvBd5w.png)
