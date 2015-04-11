@@ -14,7 +14,13 @@ It can work in one of two modes:
 
 Additionally you can filter out unequippable items.Note that they will be accepted if they are in the whitelist.
 
-## Filtered keywords
+#### Additional filters
+
+Additionally you can filter out items:
+* Depending on their quality.
+* That are above certain certain iLvl threshold.
+
+#### Filtered keywords
 
 The list of words separated by semicolon ( ; ). They are evaluated by Whitelist or Blacklist.
 
