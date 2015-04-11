@@ -21,3 +21,4 @@ There are following options for this module:
 If everything is ok then the red cross will turn into green tick , timer will start counting and spinning circle will show up on the "+" button indicating that timer is running.
 
 ## Screenshots
+![Imgur](http://i.imgur.com/k3Z643k.png)
