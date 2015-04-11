@@ -12,5 +12,5 @@ Whenever you click with Right Mouse Button on player entry in main window , cont
 Keep in mind that those windows will be attached to this one selected entry.
 
 ## Screenshots:
-
+![Imgur](http://i.imgur.com/BXkugt4.png)
 
