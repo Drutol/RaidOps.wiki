@@ -18,7 +18,7 @@ EPGP management is the core functionality with the most deep to it while the oth
 
 ## Quick Tour:
 
-The addon is quite big so I've decided to write a few small guides to help you out , but generally I'd advise to go through the UI and check how the things work.
+The addon is quite big so I've decided to write a few [small guides](Quick start) to help you out , but generally I'd advise to go through the UI and check how the things work.
 
 ## Addons in family:
 * [RaidOps](http://www.curse.com/ws-addons/wildstar/224405-easy-dkp-epgp)
