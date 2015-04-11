@@ -9,3 +9,6 @@ What is logged:
 * Time stamp
 
 Logs can be exported if needed.
+
+##Screenshots:
+![Imgur](http://i.imgur.com/c9eV9OV.png)
