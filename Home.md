@@ -24,4 +24,5 @@ The addon is quite big so I've decided to write a few small guides to help you o
 * [RaidOps](http://www.curse.com/ws-addons/wildstar/224405-easy-dkp-epgp)
 * [RaidOps Master Loot](http://www.curse.com/ws-addons/wildstar/227076-raidops-member-module)
 * [RaidOps Member Module](http://www.curse.com/ws-addons/wildstar/226320-raidops-masterloot-improved-masterloot-addon)
+* RaidOps Network Bidding - will come after we leave beta , and Drop 5 will be live.
 
