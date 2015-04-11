@@ -15,3 +15,4 @@ Decay can be performed here or from main window , there's no difference.It can b
 On the very bottom you can set MinEP and BaseGP values which serve as the default values.Note that EP cannot be lower than MinEP.
 
 ## Screenshots
+![Imgur](http://i.imgur.com/RXzH5vS.png)
