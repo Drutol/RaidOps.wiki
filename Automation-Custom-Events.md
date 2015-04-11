@@ -9,6 +9,7 @@ Event handlers are created in fill in the statement manner.
 #### Available options:
 * Enable/Disable tracking.
 * Track only while in raid.
+* Notify raid about event's triggering and what was awarded to them.
 
 #### Adding handler step by step:
 * Open CE(Custom Events window)
