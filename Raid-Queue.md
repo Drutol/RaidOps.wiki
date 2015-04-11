@@ -12,3 +12,4 @@ When you switch to raid members view only , queued players will be there. Mass E
 Raid Queue is saved between reloads.
 
 ## Screenshots
+![Imgur](http://i.imgur.com/X00P9vO.png)
