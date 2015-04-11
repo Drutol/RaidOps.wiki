@@ -46,3 +46,6 @@ OR requires only this requirement to be met while AND requires itself as well as
 You can search for certain item , if the item is found appropriate bubble will expand , grey out other items and add yellow pointer to found item.
 
 ## Screenshots:
+![Imgur](http://i.imgur.com/FBP6vji.png)
+![Imgur](http://i.imgur.com/1bU9ayW.png)
+![Imgur](http://i.imgur.com/xO2Q5vM.png)
