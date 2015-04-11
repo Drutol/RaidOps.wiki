@@ -22,3 +22,4 @@ When there are multiple items assigned they will be added to queue , you can ski
     * Percentage of this decrease can be set in Settings window.
 
 ## Screenshots:
+![Imgur](http://i.imgur.com/4jK5OUN.png)
