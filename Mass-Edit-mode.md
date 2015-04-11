@@ -14,3 +14,4 @@ Upon pressing the button toolbar with following buttons will appear:
 * Open Loot Logs for selected entries
 
 ## Screenshots
+![Imgur](http://i.imgur.com/gNPwrQV.png)
