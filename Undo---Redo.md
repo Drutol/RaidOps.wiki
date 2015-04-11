@@ -51,3 +51,7 @@ Every Undo can be redone.Just press small red arrow pointing right in Recent Act
 	* "{EP GP Decay}",
 	* "{EP Decay}",
 	* "{GP Decay}",
+
+## Screenshots
+
+![Imgur](http://i.imgur.com/z5hpLBv.png)
