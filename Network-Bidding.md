@@ -35,5 +35,6 @@ More elaborate description and setup can be found here.
  * You can customize 3 out of 4 labels (4th is Pass).
   * Enable/Disable
   * Change text that will appear
-   * "Need" -> "Mainspec" or whatever else.
 * You can check who has the addon installed.
+
+## Screenshots:
