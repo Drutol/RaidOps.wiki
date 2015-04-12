@@ -15,6 +15,7 @@ There are quite a few options while configuring roster display:
 * Display main role.
 
 ### Labels:
+![](http://i.imgur.com/BcHRRiW.png)
 
 Labels are configured via window accessed by the "+" button in the upper left corner of the roster window. You have 5 slots at your disposal and I highly recommend that the first one is containing player name.
 
