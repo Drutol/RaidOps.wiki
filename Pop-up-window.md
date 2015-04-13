@@ -1,6 +1,6 @@
 ## Description:
 
-Pop-up window appears whenever loot is distributed by Master Looter and allows to quickly add GP to the recipient.
+Pop-up window appears whenever loot is distributed by Master Looter and allows to quickly add GP to the recipient.Will appear depending on [Loot Filtering](loot filtering) settings.
 
 As it gathers data from chat , it supports following localisations:
 * English
