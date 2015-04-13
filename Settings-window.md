@@ -45,7 +45,7 @@ List of all options grouped as in the window:
 
 #### Modules accessed that can be accessed from here:
 
-* EPGP Settings
+* [EPGP Settings]()
 * Data sharing
 * Data sync
 * Guild import
