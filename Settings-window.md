@@ -21,12 +21,12 @@ List of all options grouped as in the window:
     * Use colored class icons.
     * Enumerate entries.
     * Display role icons.
-    * Count selected players in Mass Edit mode.
+    * Count selected players in [Mass Edit](mass edit mode) mode.
     * Set decimal precision of PR value.
     * Set decimal precision of EP and GP value.
 * Logging
-    * Enable/Disable Personal Logs.
-    * Enable/Disable Loot Logs.
+    * Enable/Disable [Personal Logs](personal logs).
+    * Enable/Disable [Loot Logs](loot logs).
     * Save undo logs between reloads.
 * Loot Filtering
     * Explained here.
