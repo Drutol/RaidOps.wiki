@@ -1,6 +1,6 @@
 ## Description
 
-This section can be found in Settings window.
+This section can be found in [Settings window](settings window).
 
 Whenever loot is assigned addon will check whether certain item passes the filter before passing it to other modules such as:
 * Loot Logs
