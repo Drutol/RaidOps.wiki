@@ -25,8 +25,15 @@ Separate module without unnecessary features (EPGP related) can be found on curs
 * Select looter at random.
 * Sort looters by name or PR value.
 
-## Screenshots:
+## Settings:
 
+ML settings window controls behavior of injected stuff to Master Loot addon.Accessed from:
+* Master Looter window
+* /ropsml
+* Hub window
+
+## Screenshots:
+![Imgur](http://i.imgur.com/2TJCGWh.png)
 
 
 
