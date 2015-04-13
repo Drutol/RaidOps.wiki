@@ -1,6 +1,6 @@
 ## Description:
 
-Your raid members can download their own client addon to check current state of their EP/GP as well as of their other fellow raid members.Personal logs are also something they can request.
+Your raid members can download their own [client addon](raidops member module) to check current state of their EP/GP as well as of their other fellow raid members.Personal logs are also something they can request.
 
 You can acces Data Sharing window from Settings window.
 
