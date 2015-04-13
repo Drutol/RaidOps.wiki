@@ -1,7 +1,7 @@
 ## Description
 
 EPGP Settings window allows you to switch between DKP and EPGP mode , set GP formula and decay options.
-This window is accessed from Settings window with button "EPGP Settings" in the bottom part of the Settings window.
+This window is accessed from Settings window with button "EPGP Settings" in the bottom part of the [Settings window](Settings window).
 
 Each item slot and quality has it's own modifier , additionally you can add your own multiplier. GP values can be seen on item tooltips (Settings window).
 
