@@ -21,7 +21,7 @@ Raid members **are required** to download client addon that is RaidOps Member Mo
 
 Let's say that item X has just dropped , you are the master looter and want to distribute this item. In default ML window there's new button "Network Bidding" next to the "Assign" one. Select X and press it. Window with auction for this item will be created .  Upon start all raid members will have a window informing about auction length , and options from which they can choose. As responses start appearing , bidders are arranged in tiles and groupped by their choice. Select the winner , press assign button and you are done.
 
-More elaborate description and setup can be found here.
+More elaborate description and setup can be found [here](network bidding setup).
 
 #### Options:
 
