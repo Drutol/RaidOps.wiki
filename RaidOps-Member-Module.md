@@ -43,3 +43,8 @@ Fetching logs requires you to input the name and channel in standings window as 
 * Set Guild Channel name.
 
 ## Screenshots
+![Imgur](http://i.imgur.com/sx5QYac.png)
+![Imgur](http://i.imgur.com/lKxAIgE.png)
+![Imgur](http://i.imgur.com/IwWAKBH.png)
+![Imgur](http://i.imgur.com/q0bpqyi.png)
+![Imgur](http://i.imgur.com/QS58ArA.png)
