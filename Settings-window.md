@@ -45,11 +45,11 @@ List of all options grouped as in the window:
 
 #### Modules accessed that can be accessed from here:
 
-* [EPGP Settings]()
-* Data sharing
-* Data sync
-* Guild import
-* Standby list
+* [EPGP Settings](epgp settings)
+* [Data sharing](data sharing)
+* [Data sync](data sync)
+* [Guild import](guild import)
+* [Standby list](standby list)
 * Export/Import
 * Credits
 * Changelog
