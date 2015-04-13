@@ -1,6 +1,6 @@
 ## Description:
 
-Pop-up window appears whenever loot is distributed by Master Looter and allows to quickly add GP to the recipent.
+Pop-up window appears whenever loot is distributed by Master Looter and allows to quickly add GP to the recipient.
 
 As it gathers data from chat , it supports following localisations:
 * English
