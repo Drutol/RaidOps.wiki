@@ -1,6 +1,6 @@
 ## Description:
 
-The data with roster can be sent to other players with this addon . This makes the data more safe in case of BSOD , power shoratge or whatever else. Syncing UI is accessed from Settings window.
+The data with roster can be sent to other players with this addon . This makes the data more safe in case of BSOD , power shoratge or whatever else. Syncing UI is accessed from [Settings window](settings window).
 
 You can either be:
 * Data Proivder.
@@ -13,9 +13,9 @@ This means that people will request your data , each request is logged for you t
     * Nothing will be sent or request can proceed further.
 * Send only while in raid.
 * Send data only while out of combat.
-    * Data fetching , depending on database size can , create little lag spike so you can protect yourself from that.
+    * Data fetching , depending on database size , can create little lag spike so you can protect yourself from that.
 * Smart Data preparation.
-    * Tool to fight with lag spikes.Only differences will be sent , but it comes at cost of increased likelihood of lag spike on first request from each requester and it consumes more space in order to store comparison sample.
+    * Tool to fight with lag spikes.Only differences will be sent , but it comes at cost of increased likelihood of lag spike on first request from each requester and it consumes more space in order to store comparison sample..
 
 #### Data fetching.
 
