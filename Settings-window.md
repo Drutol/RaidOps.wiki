@@ -35,12 +35,12 @@ List of all options grouped as in the window:
     * Show GP values on item tooltips.
         * Requires EToolTip addon.
     * Inject controls to Master Loot addon.
-        * And therefore enable Chat Bidding and Network Bidding.
+        * And therefore enable [Chat Bidding](chat bidding) and [Network Bidding](network bidding).
     * Remove entry from invites list on error.
         * Error is everything except Accept and Decline.
     * Track timed awards undo.
     * Enable Networking.
-        * You are invisible for other clients as far as Network Bidding is concerned.
+        * You are invisible for other clients as far as [Network Bidding](network bidding) is concerned.
 * Undo Enable/Disable
 
 #### Modules accessed that can be accessed from here:
