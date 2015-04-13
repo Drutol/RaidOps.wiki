@@ -6,9 +6,9 @@ There are following options for this module:
 * Notify
     * Each time timer finishes counting , message will be sent to party channel with notification.
 * Count HRS
-    * HRS value tracks how many hours has certain member spent raiding.Can be displayed using HRS label.
+    * HRS value tracks how mleftany hours has certain member spent raiding.Can be displayed using HRS label.
 * Track Timed Awards Undo
-    * Can be found in Settings window. Undo being limited to 15 entries could be quickly filled with those awards so you can disable it.
+    * Can be found in [Settings window](settings window). Undo being limited to 15 entries could be quickly filled with those awards so you can disable it.
 
 #### Starting Timed Awards step by step:
 
