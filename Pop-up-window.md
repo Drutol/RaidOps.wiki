@@ -19,7 +19,7 @@ When there are multiple items assigned they will be added to queue , you can ski
     * If the winner was randomed using random buttom in Master Loot window , pop-up won't appear.
 * Decrease GP value for offspec.
     * If somebody won an item for offspec you can quickly modify this value just by pressing button on the pop-up window.
-    * Percentage of this decrease can be set in Settings window.
+    * Percentage of this decrease can be set in [Settings window](settings window).
 
 ## Screenshots:
 ![Imgur](http://i.imgur.com/4jK5OUN.png)
