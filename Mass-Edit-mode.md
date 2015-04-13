@@ -10,8 +10,8 @@ Upon pressing the button toolbar with following buttons will appear:
 * Deselect all
 * Invert Selection
 * Remove Selected
-* Invite Selected
-* Open Loot Logs for selected entries
+* [Invite](mass invite) Selected
+* Open [Loot Logs](loot logs) for selected entries
 
 ## Screenshots
 ![Imgur](http://i.imgur.com/gNPwrQV.png)
