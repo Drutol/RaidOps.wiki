@@ -9,8 +9,9 @@ It has been a long time , but we've finally reached version 2.0 . If you tried t
 It does basically 3 things:
 
 - [x] EPGP Management*.
-- [x] Extended Loot Distribution System aka "Network Bidding".
+- [x] Extended Loot Distribution System aka "[Network Bidding](Network Bidding)".
 - [x] Enhancements to carbine's Master Loot Addon.
+odziej 19 days ago 99 Haskell Problems - 1 to 6 solved
 
 DKP is still there but it's no longer emphasized.
 
