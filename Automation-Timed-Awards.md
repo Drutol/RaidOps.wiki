@@ -1,6 +1,6 @@
 ## Description:
 
-Timed Awards allow to schedule a timer which will award raid members with specified amount of EP/GP or DKP. Window with Timed Awards is accessed from main window. Button ("+") is in the bottom left corner.
+Timed Awards allow to schedule a timer which will award raid members with specified amount of EP/GP or DKP. Window with Timed Awards is accessed from main window. Button ("+") is in the bottom right corner.
 
 There are following options for this module:
 * Notify
