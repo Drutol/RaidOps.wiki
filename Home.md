@@ -1,7 +1,5 @@
 # Welcome!
 
-#Currently being rewritten - version 2.0 will be released soon.
-
 It has been a long time , but we've finally reached version 2.0 . If you tried this addon long long ago I'd consider looking at it once more.
 
 ## What it does?
