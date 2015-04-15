@@ -1,5 +1,7 @@
 ## Description
 
+Accessed by /epgp
+
 There are quite a few options while configuring roster display:
 * You can change labels on top.
 * Sort by those labels in Descending or Ascending manner.
