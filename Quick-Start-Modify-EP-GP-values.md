@@ -2,7 +2,7 @@
 
 Having the roster window populated you can select entries and edit their properties such as EP and GP.You can do this in one of two modes:
 * Single Selection
-* Mass Edit
+* [Mass Edit](mass edit mode)
 
 The only real difference is that [Mass Edit](mass edit mode) mode allows you to select multiple entries at once.You can switch between modes via blue button with golden armor in the bottom left corner of main window. Now select desired entries and move on to the section on the right. This is where you input modifier value and value to modify , fill in a comment and chose a course of action. All you have to do now , is to press Add , Subtract or Set button.
 
@@ -12,7 +12,7 @@ Done something wrong again? There's a [redo](undo redo) fuction! In aforemention
 
 ## Step by step:
 
-* Type /dkp.
+* Type /epgp.
 * Select appropriate mode:
     * Single Selection
     * Mass Edit
