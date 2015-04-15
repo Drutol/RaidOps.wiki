@@ -38,3 +38,4 @@ More elaborate description and setup can be found [here](network bidding setup).
 * You can check who has the addon installed.
 
 ## Screenshots:
+![](http://i.imgur.com/Xb9BuA7.png)
