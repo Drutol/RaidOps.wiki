@@ -33,6 +33,11 @@ ML settings window controls behavior of injected stuff to Master Loot addon.Acce
 * Hub window
 
 ## Screenshots:
+[Imgur album.](http://imgur.com/a/6NaQj#0)
+![Imgur](http://i.imgur.com/XUEaH15.png)
+![Imgur](http://i.imgur.com/Vn9Q5Sd.png)
+![Imgur](http://i.imgur.com/ufYHPuW.png)
+![Imgur](http://i.imgur.com/NHPGoHM.png)
 ![Imgur](http://i.imgur.com/2TJCGWh.png)
 
 
