@@ -35,13 +35,8 @@ EPGP and DKP auctions support offspecs.
 ___
 ##### EPGP
 
-Available chat strings:
-* !bid
- * Adds bid to the list , when typed again , bid will be removed.
-* !off
- * When typed first it will create bid and add offspec flag , if bid already exists it will add or remove offspec flag from bid.
-
-If bidder is bidding for offspec then his bid will be decreased by certain percentage that can be set in options.
+With 2.02 EPGP mode now features up to 4 customizable commands let it be !1 !2 !3 and !4.
+Each command corresponds specific group.Bidders are groupped and sorted in those groups by their PR value.
 ___
 ##### Pure / Modified Roll
 
