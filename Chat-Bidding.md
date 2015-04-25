@@ -50,3 +50,6 @@ By writing !off he adds offspec flag to his bid.
 
 Open DKP means that bidding takes place in /party or /guild channel.
 Hidden DKP bids are sent via /w to the Master Looter.
+
+## Screenshots:
+![](http://i.imgur.com/crdz4ha.png)
