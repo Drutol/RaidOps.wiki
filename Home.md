@@ -3,6 +3,8 @@
 It has been a long time , but we've finally reached version 2.0 . If you tried this addon long long ago I'd consider looking at it once more.
 ### The wiki is outdated once more! You can follow in-game tutorial for basics though. I'll try to update it in the coming weeks.
 
+## It's now even more outdated... in-game tutorial should suffice. If not just ask somewhere :)
+
 ## What it does?
 
 It does basically 3 things:
