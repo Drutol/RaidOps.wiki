@@ -1,5 +1,6 @@
 ## Description:
 
+## Looks completely different now ^^ (v3.04)
 This module is an important part for all bidding functionalities provided , it heavily **alters** default carbine's Master Loot addon and therefore it's required to have the stock one enabled. If it's not found Chat and Network Bidding will be disabled.
 
 Can be disabled in Settings window.
